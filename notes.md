@@ -15,3 +15,12 @@
 4. Add .env and .venv to .gitignore
 5. Create a .env.example with placeholder values
 6. make sure backend has a health or start endpoint
+
+
+RENDER:
+- 
+- `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
+
+
+VERCEL:
+- 
