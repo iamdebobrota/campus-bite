@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Orders - CampusBite</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav id="navbar"></nav>
+    <main class="container customer-page">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">Customer account</p>
+          <h1>My orders</h1>
+          <p class="muted">Track your current orders and view past orders.</p>
+        </div>
+        <a class="btn" href="index.html">Browse restaurants</a>
+      </div>
+      <section class="card ai-card" aria-labelledby="ai-title">
+        <div class="ai-card-heading">
+          <span class="ai-icon" aria-hidden="true">✨</span>
+          <div>
+            <h2 id="ai-title">Ask about your orders</h2>
+            <p class="muted">AI answers using only your own order history.</p>
+          </div>
+        </div>
+        <form id="ai-form">
+          <div class="ai-mode" role="radiogroup" aria-label="Answer type">
+            <label class="ai-mode-option"><input type="radio" name="prompt_type" value="summary" checked /> Summary</label>
+            <label class="ai-mode-option"><input type="radio" name="prompt_type" value="insights" /> Insights</label>
+          </div>
+          <label for="ai-question">Your question</label>
+          <textarea id="ai-question" name="question" rows="2" minlength="3" maxlength="500" required
+            placeholder="e.g. How much did I spend this week?"></textarea>
+          <div class="ai-examples" aria-label="Example questions">
+            <button type="button" class="ai-chip">Summarise my last 5 orders</button>
+            <button type="button" class="ai-chip">Which of my orders are still not delivered?</button>
+            <button type="button" class="ai-chip">How much did I spend this week?</button>
+          </div>
+          <button class="btn" type="submit">Ask</button>
+        </form>
+        <p id="ai-message" class="msg" role="status" aria-live="polite"></p>
+        <div id="ai-answer" class="ai-answer" hidden></div>
+      </section>
+      <div id="customer-orders"></div>
+    </main>
+    <script type="module" src="js/pages/customer.js"></script>
+  </body>
+</html>
