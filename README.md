@@ -26,9 +26,13 @@ Campus restaurant ordering with customer, kitchen, and delivery dashboards.
 ## Local setup
 ### Backend
 cd backend && python -m venv .venv && source .venv/bin/activate
+
 pip install -r requirements.txt
+
 cp .env.example .env  # fill DATABASE_URL, JWT_SECRET, GEMINI_API_KEY
+
 uvicorn app.main:app --reload
+
 
 ### Frontend
 - cd frontend && npx serve .  # or python -m http.server
